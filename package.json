@@ -1,0 +1,28 @@
+{
+  "name": "ai-campus-v0.4",
+  "version": "0.4.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "node ./node_modules/next/dist/bin/next dev",
+    "typecheck": "node ./node_modules/typescript/bin/tsc --noEmit",
+    "build": "node ./node_modules/next/dist/bin/next build",
+    "build:ci": "NEXT_TELEMETRY_DISABLED=1 NODE_OPTIONS=--max-old-space-size=512 node ./node_modules/next/dist/bin/next build",
+    "start": "node ./node_modules/next/dist/bin/next start",
+    "verify:release": "npm run typecheck && npm run build:ci"
+  },
+  "dependencies": {
+    "next": "15.3.2",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "packageManager": "npm@10",
+  "devDependencies": {
+    "@types/node": "24.0.1",
+    "@types/react": "19.1.8",
+    "@types/react-dom": "19.1.6",
+    "typescript": "5.8.3"
+  }
+}
